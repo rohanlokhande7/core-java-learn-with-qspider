@@ -11,4 +11,12 @@ The Book price is 200.
 
   price=200; //Initialization
 
-  
+# Characteristics of variable:
+- we can store and fetch data from variable with the help of name.
+- Inside the variable we can store only one value.
+- we can modify the variable.
+- every variable having scope.
+
+
+
+    
