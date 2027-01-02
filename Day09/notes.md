@@ -3,7 +3,7 @@
 - relational operator are binary operator.
 - Result of relational operator is always boolean.
 
-**There are 6 types of relational operator**
+**There are 6 types of relational operator:-**
 1)==
 2)!=
 3)>
